@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+
+</body>
+</html><!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <title>Title</title>
+</head>
+<body>
+<form th:action="@{/artwork-list/{id}/delete(id=${id})}" th:object="${gadget}" method="post">
+    <h2>Bạn chắc chắn muốn xóa thiết bị có id là <span th:text="${id}"></span></h2>
+    <div>
+        <a th:href="@{/artwork-list}" class="btn btn-primary">Hủy</a>
+        <button type="submit" class="btn btn-danger">Xóa</button>
+    </div>
+</form>
+
+
+</body>
+</html>
